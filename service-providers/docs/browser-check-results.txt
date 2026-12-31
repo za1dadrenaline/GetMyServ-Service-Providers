@@ -1,0 +1,9 @@
+TC01 PASS: initial 10 providers
+TC02 PASS: case-insensitive search with surrounding spaces
+TC03 PASS: Cleaning category
+TC04 PASS: combined category and search
+TC05 PASS: empty state and clear filters
+Responsive mobile layout: no horizontal overflow
+Error state and retry pass
+No uncaught browser errors
+Direct API: 200, 10 records
